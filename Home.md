@@ -14,3 +14,12 @@ The goal is to jump, run, and defeat enemies while avoiding traps, collecting co
 [Eric Argemi](https://github.com/ErikArgemi)
 
 # Sections Index
+1. [General Analysis](https://github.com/JiaHaoZhao05/Project-01/wiki/General-Analysis)
+
+2. [Design](https://github.com/JiaHaoZhao05/Project-01/wiki/Design)
+
+3. [UI](https://github.com/JiaHaoZhao05/Project-01/wiki/UI)
+
+4. [Audio](https://github.com/JiaHaoZhao05/Project-01/wiki/Audio)
+
+5. [Art](https://github.com/JiaHaoZhao05/Project-01/wiki/Art)
