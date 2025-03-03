@@ -112,7 +112,7 @@ Event: Time reaches 0 → Mario loses a life.
 **Flagpole** – The goal of the level.
 
 Event: Mario touches flagpole → Level ends, score awarded based on height that Mario touched of the pole.
-### Controls
+# Controls
 Key A – Move Mario to left.
 
 Key D - Move Mario to right.
