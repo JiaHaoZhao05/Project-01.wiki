@@ -35,3 +35,4 @@ Shows the remaining time to complete the level.
 
 It appears only at the start of a new life, shows the number of remaining lives.
 ## Sprite sheet
+[Sprite Sheets](https://github.com/JiaHaoZhao05/Project-01/tree/main/resources/Sprite%20sheets)
