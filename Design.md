@@ -85,21 +85,13 @@ Some contain:
 
 ![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CoinForBlueBG.gif) Coins – Adds to the player’s score and grants a 1-Up after 100 are collected.
 
-Super Mushroom (if Small Mario) – Transforms Mario into Super Mario.
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/MagicMushroom.png) Super Mushroom (if Small Mario) – Transforms Mario into Super Mario.
 
-![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/MagicMushroom.png)
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/1upMushroom.png) 1-Up Mushroom – Grants an extra life.
 
-1-Up Mushroom – Grants an extra life.
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/FireFlower.gif) Fire Flower - Transforms Mario into Fiery Mario.
 
-![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/1upMushroom.png)
-
-Fire Flower - Transforms Mario into Fiery Mario.
-
-![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/FireFlower.gif)
-
-Super Star (also called Starman) - Let Mario be invincible for a while.
-
-![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Starman.gif)
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Starman.gif) Super Star (also called Starman) - Let Mario be invincible for a while.
 
 **Brick Blocks**
 
