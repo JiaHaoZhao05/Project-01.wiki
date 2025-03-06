@@ -5,7 +5,7 @@
 ## Genre
 [Super Mario Bros 1](https://en.wikipedia.org/wiki/Super_Mario_Bros.) for the [Nintendo Entertainment System (NES)](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) is classified under the [platform video game](https://en.wikipedia.org/wiki/Platformer), specifically a 2D [side-scrolling platformer](https://en.wikipedia.org/wiki/Side-scrolling_video_game). 
 
-This genre originated from the video game created by [Universal Entertainment Corporation](https://en.wikipedia.org/wiki/Universal_Entertainment) in 1980, [Space Panic](https://en.wikipedia.org/wiki/Space_Panic).
+This genre originated from the video game created by [Universal Entertainment Corporation](https://en.wikipedia.org/wiki/Universal_Entertainment) in 1980, [Space Panic](https://en.wikipedia.org/wiki/Space_Panic), this genre is mainly characterized by having a character running through a moving horizontal plane while avoiding or using the obstacles.
 
 ![image](https://github.com/user-attachments/assets/a3541c87-4ac7-437d-8e38-692516af5479)
 
