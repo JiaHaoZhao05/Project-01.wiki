@@ -47,7 +47,7 @@ Crouch – Only available when in Super Mario form.
 
 Stomp Enemy – Landing on enemies defeats them.
 
-Break Blocks – Super Mario can break brick blocks.
+Break Blocks – Super Mario can break brick blocks by hitting the bottom.
 ### Non-Player Character
 **Goomba**
 
