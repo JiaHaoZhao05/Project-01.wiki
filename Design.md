@@ -68,6 +68,7 @@ Event: Mario hits the shell again → Action: Shell slides, knocking out other e
 ![image](https://github.com/user-attachments/assets/fdf623b1-d91b-42ff-8caa-76946c7322ff)
 
 **Room Objects**
+
 Ground Tiles – Solid platforms that Mario can stand on.
 
 Pipes – Some pipes can be entered by pressing down, leading to secret underground areas.
