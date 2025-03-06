@@ -11,6 +11,7 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 ## Level 1
 ![image](https://github.com/user-attachments/assets/cdfd46fd-5ee6-45df-a321-818d72d1da38)
 **Difficulty**: easy
+
 **Items**: 13 question blocks / 11 bricks / 6 water pipes / 5 hindrances / 1 hide map / 1 flagpole(checkpoint)
 
 **Power-ups**: 3 magic mushrooms / 1 up mushroom / 1 starman
