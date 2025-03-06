@@ -13,8 +13,12 @@ This genre originated from the video game created by [Universal Entertainment Co
 [Adventure Island](https://en.wikipedia.org/wiki/Adventure_Island_(video_game)) is a side-scrolling platformer for the NES. Players control Master Higgins, a young adventurer who must traverse treacherous islands to rescue his kidnapped girlfriend. Armed with a stone axe and a skateboard power-up, he battles wild creatures, avoids obstacles, and collects fruit to maintain his stamina.
 
 ![image](https://github.com/user-attachments/assets/ef7aeed4-4016-418a-9200-4cca619eae05)
+
 [Sonic the Hedgehog](https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)) is a side-scrolling platformer for the [SEGA Genesis](https://en.wikipedia.org/wiki/Sega_Genesis). Players control Sonic, a blue hedgehog, who attempts to rescue the animals kidnappped by Dr. Ivo Robotnik (A.K.A. Eggman) traveling several zones to destroy the antagonists creations.
+
 ![image](https://archive.org/serve/sg_Sonic_the_Hedgehog_Rev_1_1991_Sega_JP-KR_en/Sonic_the_Hedgehog_Rev_1_1991_Sega_JP-KR_en_screenshot.gif)
+
+
 ## History of the game
 1. **Original Creators**: [Super Mario Bros 1](https://en.wikipedia.org/wiki/Super_Mario_Bros.) is part of the Super Mario series, which Shigeru Miyamoto created.
 
