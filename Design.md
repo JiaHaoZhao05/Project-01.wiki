@@ -14,7 +14,7 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 
 **Items**: 13 question blocks / 11 bricks / 6 water pipes / 5 hindrances / 1 hidden map / 1 flagpole (checkpoint)
 
-**Power-ups**: 3 magic mushrooms / 1 up mushroom / 1 star power-up
+**Power-ups**: 3 magic mushrooms / 1 up mushroom / 1 starman
 
 **Enemies**: 16 little goomba / 1 koopa troopa
 
@@ -123,4 +123,6 @@ Key D - Move Mario to right.
 
 Key S  - Crouch (when Mario is Super Mario).
 
-Key SPACE - Jump.
+Key W - Jump.
+
+Key SPACEBAR - Fire (when Mario is Fiery Mario).
