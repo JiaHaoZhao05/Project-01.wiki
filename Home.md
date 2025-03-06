@@ -5,13 +5,13 @@ The goal is to jump, run, and defeat enemies while avoiding traps, collecting co
 ![SI_3DSVC_SuperMarioBros](https://github.com/user-attachments/assets/fb79aafa-ead2-4607-be88-5b58c977ed0b)
 
 # Team Members
-[JiaHao Zhao](https://github.com/JiaHaoZhao05)
+Designer: [JiaHao Zhao](https://github.com/JiaHaoZhao05)
 
-[ZheHao Li](https://github.com/jeremy-zhehaoli)
+Designer: [ZheHao Li](https://github.com/jeremy-zhehaoli)
 
-[Adria Puerto](https://github.com/AdriaPuerto04)
+Artist: [Adria Puerto](https://github.com/AdriaPuerto04)
 
-[Eric Argemi](https://github.com/ErikArgemi)
+Programmer: [Eric Argemi](https://github.com/ErikArgemi)
 
 # Sections Index
 1. [General Analysis](https://github.com/JiaHaoZhao05/Project-01/wiki/General-Analysis)
