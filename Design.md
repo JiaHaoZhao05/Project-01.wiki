@@ -32,10 +32,12 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 ### Player Character
 **-States:**
 
-Small Mario, Super Mario (if he gets a Mushroom).
+Small Mario, Super Mario (if he gets a Mushroom), Fire Mario (if he gets a flower)
 
 ![image](https://github.com/user-attachments/assets/7e02e2f0-d016-4420-afb1-0b7494ca48be)
 ![image](https://github.com/user-attachments/assets/32653030-522a-46c3-8836-974ed0c8d65c)
+![image](https://github.com/user-attachments/assets/d93fa22c-a35b-454b-9f83-f4fe3e6d1de6)
+
 
 **-Actions:**
 
