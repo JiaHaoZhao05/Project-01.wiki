@@ -91,7 +91,7 @@ Some contain:
 
 ![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/FireFlower.gif) Fire Flower - Transforms Mario into Fiery Mario.
 
-![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Starman.gif) Super Star (also called Starman) - Let Mario be invincible for a while.
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Starman.gif) Super Star (also called Starman) - Makes Mario be invincible for a while.
 
 **Brick Blocks**
 
