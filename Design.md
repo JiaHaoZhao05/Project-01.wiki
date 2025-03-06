@@ -71,8 +71,6 @@ Event: Mario hits the shell again → Action: Shell slides, knocking out other e
 
 Ground Tiles – Solid platforms that Mario can stand on.
 
-![image](https://images.cults3d.com/UB2mxVQQZw1lpm-3mevpCHz0Rfk=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/23706764/illustration-file/9a68af45-c2e4-4024-9ff8-87511252b533/d1a5d8ba0d1b47605433fed2057474a0.png)
-
 Pipes – Some pipes can be entered by pressing down, leading to secret underground areas.
 
 **Question Block**
