@@ -79,13 +79,29 @@ Pipes – Some pipes can be entered by pressing down, leading to secret undergro
 
 Event: Mario hits it from below → Action: Releases a coin or power-up.
 
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/QuestionBlock.gif)
+
 Some contain:
 
 Coins – Adds to the player’s score and grants a 1-Up after 100 are collected.
 
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CoinForBlueBG.gif)
+
 Super Mushroom (if Small Mario) – Transforms Mario into Super Mario.
 
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/MagicMushroom.png)
+
 1-Up Mushroom – Grants an extra life.
+
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/1upMushroom.png)
+
+Fire Flower - Transforms Mario into Fiery Mario.
+
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/FireFlower.gif)
+
+Super Star (also called Starman) - Let Mario be invincible for a while.
+
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Starman.gif)
 
 **Brick Blocks**
 
@@ -94,6 +110,8 @@ Event: Small Mario hits it → No effect.
 Event: Super Mario hits it → Breaks the block.
 
 Some contain hidden items, such as power-ups or coins.
+
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/BrickBlockBrown.png)
 
 **Hidden Blocks**
 
