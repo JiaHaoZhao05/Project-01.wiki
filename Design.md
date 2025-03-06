@@ -30,14 +30,14 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 * Collecting 100 coins grants an extra life.
 ## Game Objects
 ### Player Character
-**States:**
+**-States:**
 
 Small Mario, Super Mario (if he gets a Mushroom).
 
 ![image](https://github.com/user-attachments/assets/7e02e2f0-d016-4420-afb1-0b7494ca48be)
 ![image](https://github.com/user-attachments/assets/32653030-522a-46c3-8836-974ed0c8d65c)
 
-**Actions:**
+**-Actions:**
 
 Move Left/Right – Move Mario across the screen.
 
@@ -49,7 +49,7 @@ Stomp Enemy – Landing on enemies defeats them.
 
 Break Blocks – Super Mario can break brick blocks by hitting the bottom.
 ### Non-Player Character
-**Goomba**
+**-Goomba**
 
 Moves left continuously until hitting a wall or falling off a ledge.
 
@@ -57,7 +57,7 @@ Event: Mario jumps on it → Action: It gets squashed and disappears.
 
 ![image](https://github.com/user-attachments/assets/00b12993-0d8a-4402-b6b6-089ef69519af)
 
-**Koopa Troopa**
+**-Koopa Troopa**
 
 Moves left continuously.
 
