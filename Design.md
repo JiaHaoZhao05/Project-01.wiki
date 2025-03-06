@@ -83,9 +83,7 @@ Event: Mario hits it from below → Action: Releases a coin or power-up.
 
 Some contain:
 
-Coins – Adds to the player’s score and grants a 1-Up after 100 are collected.
-
-![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CoinForBlueBG.gif)
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CoinForBlueBG.gif) Coins – Adds to the player’s score and grants a 1-Up after 100 are collected.
 
 Super Mushroom (if Small Mario) – Transforms Mario into Super Mario.
 
