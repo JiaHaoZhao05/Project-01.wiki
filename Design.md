@@ -8,7 +8,7 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 
 ![image](https://github.com/user-attachments/assets/4711a87b-ee83-4dce-a887-4f325fe127fd)
 # Analysis of each level
-## Level 1-1
+### Level 1-1
 ![image](https://github.com/user-attachments/assets/cdfd46fd-5ee6-45df-a321-818d72d1da38)
 **Difficulty**: easy
 
