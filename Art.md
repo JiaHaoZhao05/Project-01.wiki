@@ -8,114 +8,72 @@ The art style of Super Mario Bros is bright, colourful, and whimsical, creating 
 
 
 ## Level art
-### World 1
-1-1:
-- Enemies: Goombas, Koopa Troopas
-- Items: Super Mushroom, Fire Flower, 1-Up Mushroom, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Goomba
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/LittleGoomba.gif)
 
-1-2:
-- Enemies: Goombas, Koopa Troopas
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Levels: 1-1, 1-2, 1-3, 1-4, 2-1, 2-2, 2-3, 2-4, 3-1, 3-2, 3-3, 3-4, 4-1, 4-2, 4-3, 4-4, 5-1, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
 
-1-3:
-- Enemies: Goombas, Koopa Troopas
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Koopa Troopa
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaTroopaGreen.gif)
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaTroopaRed.gif)
 
-1-4:
-- Enemies: Fire Bars, Bowser (disguised as Goomba)
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Levels: 1-1, 1-2, 1-3, 1-4, 2-1, 2-2, 2-3, 2-4, 3-1, 3-2, 3-3, 3-4, 4-1, 4-2, 4-3, 4-4, 5-1, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
 
-### World 2
+Koopa Paratroopa
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaParatroopaGreen.gif)
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaParatroopaRed.gif)
 
-2-1:
-- Enemies: Goombas, Koopa Troopas, Piranha Plants
-- Items: Super Mushroom, Fire Flower, Starman, Coins
-- Blocks: Question Blocks, Brick Blocks
+Levels: 1-1, 1-2, 1-3, 1-4, 2-1, 2-2, 2-3, 2-4, 3-1, 3-2, 3-3, 3-4, 4-1, 4-2, 4-3, 4-4, 5-1, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
 
-2-2:
-- Enemies: Bloobers, Cheep Cheeps
-- Items: Coins
-- Blocks: None (underwater level)
+Piranha Plant
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/PiranaPlant.gif)
 
-2-3:
-- Enemies: Cheep Cheeps
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Levels: 1-2, 1-4, 2-1, 2-2, 2-4, 3-1, 3-2, 3-4, 4-1, 4-2, 4-4, 5-1, 5-2, 5-4, 6-1, 6-2, 6-4, 7-1, 7-2, 7-4, 8-1, 8-2, 8-4​
 
-2-4:
-- Enemies: Fire Bars, Bowser (disguised as Koopa Troopa)
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Buzzy Beetle
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/BuzzyBeetle.gif)
 
-### World 3
+Levels: 4-2, 4-3, 4-4, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
 
-3-1:
-- Enemies: Goombas, Koopa Troopas, Hammer Bros
-- Items: Super Mushroom, Fire Flower, 1-Up Mushroom, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Hammer Bro
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/TheHammerBrothers.gif)
 
-3-2:
-- Enemies: Goombas, Koopa Troopas
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Levels: 3-1, 3-2, 3-3, 3-4, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 8-3​
 
-3-3:
-- Enemies: Koopa Troopas, Paratroopas
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Bloober
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Bloober.gif)
 
-3-4:
-- Enemies: Fire Bars, Bowser (disguised as Buzzy Beetle)
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Levels: 2-2, 7-2​
 
-### World 4
+Cheep Cheep
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CheepCheepGrey.gif)
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CheepCheepRed.gif)
 
-4-1:
-- Enemies: Lakitu, Spinies
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Levels: 2-2, 2-3, 7-2, 7-3​
 
-4-2:
-- Enemies: Goombas, Koopa Troopas, Piranha Plants
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Bullet Bill
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/BulletBill.png)
 
-4-3:
-- Enemies: Paratroopas
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Levels: 5-1, 5-3, 7-1, 8-1, 8-2​
 
-4-4:
-- Enemies: Fire Bars, Bowser (disguised as Spiny)
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Lakitu
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Lakitu.gif)
 
-### World 5
+Levels: 4-1, 6-1, 8-2​
 
-5-1:
-- Enemies: Goombas, Koopa Troopas, Bullet Bills
-- Items: Super Mushroom, Fire Flower, 1-Up Mushroom, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Spiny
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Spiny.gif)
 
-5-2:
-- Enemies: Goombas, Koopa Troopas, Hammer Bros., Bullet Bills, Piranha Plants
-- Items: Super Mushroom, Fire Flower, Starman, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Levels: 4-1, 6-1, 8-2​
 
-5-3:
-- Enemies: Goombas, Koopa Troopas, Bullet Bills
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks
+Fire Bar
 
-5-4:
-- Enemies: Fire Bars, Bowser (disguised as Lakitu)
-- Items: Super Mushroom, Fire Flower, Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+Levels: 1-4, 2-4, 3-4, 4-4, 5-4, 6-4, 7-4, 8-4​
+
+Bowser
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Bowser.gif)
+
+Levels: 1-4, 2-4, 3-4, 4-4, 5-4, 6-4, 7-4, 8-4
 
 
 
