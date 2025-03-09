@@ -11,6 +11,8 @@ The art style of Super Mario Bros is bright, colourful, and whimsical, creating 
 
 ![NES - Super Mario Bros - World 1-1](https://github.com/user-attachments/assets/3056d8ef-416f-4f8d-a0ba-608a9f4b5a01)
 
+![NES - Super Mario Bros - World 1-2](https://github.com/user-attachments/assets/b2df1bae-8960-4ab4-83f3-c7d8cb1430cb)
+
 Goomba
 
 ![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/LittleGoomba.gif)
