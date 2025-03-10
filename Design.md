@@ -123,6 +123,80 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 - Enemies: Fire Bars, Bowser (disguised as Lakitu)
 - Items: Super Mushroom, Fire Flower, Coins
 - Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+
+### World 6
+
+6-1:
+- Enemies: Lakitu, Spiny, Piranha Plant
+- Items: Super Mushroom, Fire Flower, 1-Up Mushroom (hidden), Coins
+- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+
+### World 6
+
+6-1:
+- Enemies: Lakitu, Spiny, Piranha Plant
+- Items: Super Mushroom, Fire Flower, 1-Up Mushroom (hidden), Coins
+- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+
+6-2:
+- Enemies: Goomba, Koopa Troopa, Koopa Paratroopa, Buzzy Beetle, Piranha Plant
+- Items: Super Mushroom, Fire Flower, Starman, Coins
+- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+
+6-3:
+- Enemies: Bullet Bill
+- Items: Coins, Super Mushroom, Fire Flower
+- Blocks: Moving Platforms, Scales
+
+6-4:
+- Enemies: Fire Bar, Podoboo, Bowser (disguised as Bloober)
+- Items: Coins, Super Mushroom, Fire Flower
+- Blocks: None
+
+### World 7
+
+7-1:
+- Enemies: Bullet Bill, Koopa Troopa, Koopa Paratroopa, Goomba, Piranha Plant
+- Items: Super Mushroom, Fire Flower, 1-Up Mushroom (hidden), Coins
+- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+
+7-2:
+- Enemies: Bloober, Cheep Cheep, Piranha Plant
+- Items: Coins
+- Blocks: None
+
+7-3:
+- Enemies: Koopa Troopa, Cheep Cheep, Koopa Paratroopa
+- Items: Coins, Super Mushroom, Fire Flower
+- Blocks: None
+
+7-4:
+- Enemies: Fire Bar, Podoboo, Bowser (disguised as Spiny)
+- Items: None
+- Blocks: None
+
+### World 8
+
+8-1:
+- Enemies: Goomba, Koopa Troopa, Koopa Paratroopa, Buzzy Beatle, Piranha Plant
+- Items: Coins, Starman, 1-Up Mushroom (hidden)
+- Blocks: Question Blocks, Brick Blocks
+
+8-2:
+- Enemies: Goomba, Koopa Paratroopa, Spiny, Buzzy Beatle, Lakitu, Turtle Cannon, Bullet Bill, Piranha Plant
+- Items: Super Mushroom, Fire Flower, 1-Up Mushroom (hidden), Coins
+- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+
+8-3:
+- Enemies: Hammer Bro, Koopa Troopa, Koopa Paratroopa, Piranha Plant, Turtle Cannon, Bullet Bill
+- Items: Super Mushroom, Fire Flower, Coins
+- Blocks: Question Blocks, Brick Blocks
+
+8-4:
+- Enemies: Goomba, Koopa Paratroopa,Buzzy Beetle, Piranha Plant, Hammer Bro, Cheep Cheeps, Bloober, Fire Bar, Podoboo, Bowser
+- Items: Coins
+- Blocks: None
+
 ## Enemies appearance
 
 Goomba
