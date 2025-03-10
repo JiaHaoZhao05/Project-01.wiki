@@ -5,10 +5,8 @@
 ## Mood analysis
 The art style of Super Mario Bros is bright, colourful, and whimsical, creating a lighthearted and adventurous mood. The game world is designed to be fun and welcoming. The art direction was inspired by classic Japanese and Western fairy tales, the pixel art was shaped by NES limitations but remains iconic due to its expressive simplicity.
 ## Sprites
-![NES - Super Mario Bros - Mario   Luigi](https://github.com/user-attachments/assets/3752cb61-708f-4d27-b378-377e100aee10)
-![NES - Super Mario Bros - Enemies   Bosses](https://github.com/user-attachments/assets/b6b8fd5b-111f-4ee2-aede-98cd43ea9c57)
-![NES - Super Mario Bros - Items Objects and NPCs](https://github.com/user-attachments/assets/7729eb52-bcc7-4bb7-a829-b34b0064effa)
-![NES - Super Mario Bros - Tileset](https://github.com/user-attachments/assets/86134294-0f84-4d4a-bbba-e304465b5e67)
+![NES - Super Mario Bros - Mario   Luigi](https://github.com/user-attachments/assets/3752cb61-708f-4d27-b378-377e100aee10) ![NES - Super Mario Bros - Enemies   Bosses](https://github.com/user-attachments/assets/b6b8fd5b-111f-4ee2-aede-98cd43ea9c57)
+![NES - Super Mario Bros - Items Objects and NPCs](https://github.com/user-attachments/assets/7729eb52-bcc7-4bb7-a829-b34b0064effa) ![NES - Super Mario Bros - Tileset](https://github.com/user-attachments/assets/86134294-0f84-4d4a-bbba-e304465b5e67)
 ## Level art
 
 **Overworld**
