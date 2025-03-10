@@ -131,13 +131,6 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 - Items: Super Mushroom, Fire Flower, 1-Up Mushroom (hidden), Coins
 - Blocks: Question Blocks, Brick Blocks, Hidden Blocks
 
-### World 6
-
-6-1:
-- Enemies: Lakitu, Spiny, Piranha Plant
-- Items: Super Mushroom, Fire Flower, 1-Up Mushroom (hidden), Coins
-- Blocks: Question Blocks, Brick Blocks, Hidden Blocks
-
 6-2:
 - Enemies: Goomba, Koopa Troopa, Koopa Paratroopa, Buzzy Beetle, Piranha Plant
 - Items: Super Mushroom, Fire Flower, Starman, Coins
