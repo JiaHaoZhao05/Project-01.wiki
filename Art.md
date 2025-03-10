@@ -15,25 +15,25 @@ The art style of Super Mario Bros is bright, colourful, and whimsical, creating 
 
 ![NES - Super Mario Bros - World 1-1](https://github.com/user-attachments/assets/3056d8ef-416f-4f8d-a0ba-608a9f4b5a01)
 
-Appearance: 1-1, 1-2, 1-3, 2-1, 2-2, 2-3, 3-1, 3-2, 3-3, 4-1, 4-2, 4-3, 5-1, 5-2, 5-3, 6-1, 6-2, 6-3, 7-1, 7-2, 7-3, 8-1, 8-2, 8-3
+Appearances: 1-1, 1-2, 1-3, 2-1, 2-2, 2-3, 3-1, 3-2, 3-3, 4-1, 4-2, 4-3, 5-1, 5-2, 5-3, 6-1, 6-2, 6-3, 7-1, 7-2, 7-3, 8-1, 8-2, 8-3
 
 **Underground**
 
 ![NES - Super Mario Bros - World 1-2](https://github.com/user-attachments/assets/b2df1bae-8960-4ab4-83f3-c7d8cb1430cb)
 
-Appearance: 1-1, 1-2, 2-1, 3-1, 4-1, 4-2, 5-1, 6-2, 7-1, 8-1, 8-2
+Appearances: 1-1, 1-2, 2-1, 3-1, 4-1, 4-2, 5-1, 6-2, 7-1, 8-1, 8-2
 
 **Underwater**
 
 ![NES - Super Mario Bros - World 7-2](https://github.com/user-attachments/assets/766c1f67-6a71-40a6-b8d2-ad06865cec29)
 
-Appearance: 2-2, 5-2, 6-2, 7-2, 8-4
+Appearances: 2-2, 5-2, 6-2, 7-2, 8-4
 
 **Castle**
 
 ![NES - Super Mario Bros - World 4-4](https://github.com/user-attachments/assets/f831dd32-a0d6-4c16-8a03-2289cb85451e)
 
-Appearance: 1-4, 2-4, 3-4, 4-4, 5-4, 6-4, 7-4, 8-4
+Appearances: 1-4, 2-4, 3-4, 4-4, 5-4, 6-4, 7-4, 8-4
 
 World 1-1
 
