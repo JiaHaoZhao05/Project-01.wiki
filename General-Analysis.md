@@ -20,10 +20,10 @@ This genre originated from the video game created by [Universal Entertainment Co
 
 
 ## History of the game
-1. **Original Creators**: [Super Mario Bros 1](https://en.wikipedia.org/wiki/Super_Mario_Bros.) is part of the Super Mario series, which Shigeru Miyamoto created.
+1. **Original Creators**: [Super Mario Bros 1](https://en.wikipedia.org/wiki/Super_Mario_Bros.) is part of the Super Mario series, which Shigeru Miyamoto created in New York.
 
 2. **Release Date**: [Super Mario Bros 1](https://en.wikipedia.org/wiki/Super_Mario_Bros.) was released for the [Nintendo Entertainment System (NES)](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) in Japan on September 13, 1985.
 
 3. **History of Versions**: [Super Mario Bros 1](https://en.wikipedia.org/wiki/Super_Mario_Bros.) is the successor to the 1983 arcade game Mario Bros. and the first game in the Super Mario series. 
 
-4. **Birth of Mario**: The concept of Mario was firstly conceived with another game, [Donkey Kong](https://en.wikipedia.org/wiki/Donkey_Kong), where he was known as Jumpman, the popularity of the character was the lead to the creation of its own series.
+4. **Birth of Mario**: The concept of Mario was firstly conceived with another game, [Donkey Kong](https://en.wikipedia.org/wiki/Donkey_Kong), where he was known as Jumpman, the popularity of the character was the lead to the creation of its own series. Becoming an italian plumber that traverse througout the mushroom kingdom in order to save their princess.
