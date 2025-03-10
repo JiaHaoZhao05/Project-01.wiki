@@ -123,6 +123,74 @@ It follows a classic hero’s journey, where Mario sets out to rescue Princess P
 - Enemies: Fire Bars, Bowser (disguised as Lakitu)
 - Items: Super Mushroom, Fire Flower, Coins
 - Blocks: Question Blocks, Brick Blocks, Hidden Blocks
+## Enemies appearance
+
+Goomba
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/LittleGoomba.gif)
+
+Levels: 1-1, 1-2, 1-3, 1-4, 2-1, 2-2, 2-3, 2-4, 3-1, 3-2, 3-3, 3-4, 4-1, 4-2, 4-3, 4-4, 5-1, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
+
+Koopa Troopa
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaTroopaGreen.gif)
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaTroopaRed.gif)
+
+Levels: 1-1, 1-2, 1-3, 1-4, 2-1, 2-2, 2-3, 2-4, 3-1, 3-2, 3-3, 3-4, 4-1, 4-2, 4-3, 4-4, 5-1, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
+
+Koopa Paratroopa
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaParatroopaGreen.gif)
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/KoopaParatroopaRed.gif)
+
+Levels: 1-1, 1-2, 1-3, 1-4, 2-1, 2-2, 2-3, 2-4, 3-1, 3-2, 3-3, 3-4, 4-1, 4-2, 4-3, 4-4, 5-1, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
+
+Piranha Plant
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/PiranaPlant.gif)
+
+Levels: 1-2, 1-4, 2-1, 2-2, 2-4, 3-1, 3-2, 3-4, 4-1, 4-2, 4-4, 5-1, 5-2, 5-4, 6-1, 6-2, 6-4, 7-1, 7-2, 7-4, 8-1, 8-2, 8-4​
+
+Buzzy Beetle
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/BuzzyBeetle.gif)
+
+Levels: 4-2, 4-3, 4-4, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 7-1, 7-2, 7-3, 7-4, 8-1, 8-2, 8-3, 8-4​
+
+Hammer Bro
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/TheHammerBrothers.gif)
+
+Levels: 3-1, 3-2, 3-3, 3-4, 5-2, 5-3, 5-4, 6-1, 6-2, 6-3, 6-4, 8-3​
+
+Bloober
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Bloober.gif)
+
+Levels: 2-2, 7-2​
+
+Cheep Cheep
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CheepCheepGrey.gif)
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/CheepCheepRed.gif)
+
+Levels: 2-2, 2-3, 7-2, 7-3​
+
+Bullet Bill
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/BulletBill.png)
+
+Levels: 5-1, 5-3, 7-1, 8-1, 8-2​
+
+Lakitu
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Lakitu.gif)
+
+Levels: 4-1, 6-1, 8-2​
+
+Spiny
+![](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Spiny.gif)
+
+Levels: 4-1, 6-1, 8-2​
+
+Fire Bar
+
+Levels: 1-4, 2-4, 3-4, 4-4, 5-4, 6-4, 7-4, 8-4​
+
+Bowser
+![image](https://nesmaps.com/maps/SuperMarioBrothers/sprites/Bowser.gif)
+
+Levels: 1-4, 2-4, 3-4, 4-4, 5-4, 6-4, 7-4, 8-4
 
 # Gameplay
 ## Game Rules
